@@ -1,4 +1,4 @@
-# protfolio-simle-website
+ # protfolio-simle-website
 
 ### 📌 Portfolio Website (HTML & CSS)
 
@@ -34,12 +34,4 @@ It serves as a **foundation project** for understanding how static websites are 
 * Understand page linking and layout design
 
 ---
-
-If you want, I can also:
-
-* Make it **more beginner-focused**
-* Make it **more professional for recruiters**
-* Add a **short version** for repo description
-* Add **future improvements section**
-
-Just tell me 👍
+🚀 🔗 Live Website:https://lnkd.in/gTswCm-B
